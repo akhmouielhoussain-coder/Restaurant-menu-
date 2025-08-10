@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الطعام</title>
+    <style>
+        body {
+            font-family: 'Tahoma', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff8f0;
+            color: #333;
+            text-align: center;
+        }
+        header {
+            background-color: #d35400;
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .menu-section {
+            padding: 20px;
+        }
+        .menu-item {
+            background: white;
+            margin: 10px auto;
+            padding: 15px;
+            border-radius: 10px;
+            max-width: 500px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .price {
+            color: #d35400;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>قائمة الطعام</h1>
+        <p>مطعم الخير</p>
+    </header>
+
+    <section class="menu-section">
+        <h2>🍽 المقبلات</h2>
+        <div class="menu-item">
+            <h3>سلطة خضراء <span class="price">5$</span></h3>
+            <p>خضروات طازجة مع صلصة خاصة.</p>
+        </div>
+        <div class="menu-item">
+            <h3>شوربة عدس <span class="price">4$</span></h3>
+            <p>عدس مطبوخ مع توابل شرقية.</p>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>🥘 الأطباق الرئيسية</h2>
+        <div class="menu-item">
+            <h3>كباب مشوي <span class="price">12$</span></h3>
+            <p>لحم طازج مشوي على الفحم.</p>
+        </div>
+        <div class="menu-item">
+            <h3>دجاج بالأرز <span class="price">10$</span></h3>
+            <p>دجاج متبل مع أرز بسمتي.</p>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>🍰 الحلويات</h2>
+        <div class="menu-item">
+            <h3>بقلاوة <span class="price">6$</span></h3>
+            <p>بقلاوة تركية بالمكسرات.</p>
+        </div>
+    </section>
+
+    <section class="menu-section">
+        <h2>🥤 المشروبات</h2>
+        <div class="menu-item">
+            <h3>شاي <span class="price">2$</span></h3>
+        </div>
+        <div class="menu-item">
+            <h3>قهوة <span class="price">3$</span></h3>
+        </div>
+    </section>
+
+</body>
+</html>
